@@ -1,0 +1,33 @@
+.Box{
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgba(239, 234, 234, 0.715);
+    margin: auto;
+    box-shadow:0 0 5px rgba(153, 153, 169, 0.63);
+    border-radius: 100%;
+    box-sizing: border-box;
+    position: relative;
+
+}
+.Box img{
+    height: 100%;
+    border-radius: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.Box > .dot{
+    height: 20%;
+    width: 20%;
+    position: absolute;
+    background-color: green;
+    right: 10px;
+    bottom: 30px;
+    border-radius: 100%;
+    border: 6px solid white;
+}
+.Box > h1{
+    text-align: center;
+    border: 2px solid green;
+    border-radius: 100px;
+    background-color: rgba(0, 255, 255, 0.556);
+}

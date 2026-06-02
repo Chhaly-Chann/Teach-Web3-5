@@ -1,0 +1,94 @@
+.nav{
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0%;
+    display: flex;
+    background: linear-gradient(-45deg, #12bd09, #2d07ec, #f63606, #3f5efb);
+    background-size: 400% 400%;
+    animation: nav-move 15s ease infinite;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    
+}
+@keyframes nav-move{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+    padding: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+.logo > img{
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    overflow: hidden;
+}
+.icon{
+    color: white;
+    
+}
+.list{
+    display: flex;
+    color: white;
+    font-size: 20px;
+    list-style-type: none;
+    gap: 60px;
+    margin-right: 40px;
+}
+.side > img{
+    width: 101%;
+    height: 500px;
+    border-radius: 4px;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 550px;
+    gap: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    
+}
+.Card{
+    background-color: rgba(61, 7, 223, 0.919);
+    overflow: hidden;
+    position: relative;
+    color: aliceblue;
+    position: static;
+}
+.Card{
+    border: 2px solid rgb(161, 161, 161);
+    border-radius: 15px;
+    padding: 15px;
+    overflow: hidden;
+    text-align: center;
+}
+.Card > img{
+    width: 85%;
+    height: 375px;
+    border-radius: 15px;
+}
+.buy{
+    width: 100px;
+    border-radius: 30px;
+    border: 1px solid gray;
+}
+.Card > button{
+    background-color: #05f325e0;
+    
+}

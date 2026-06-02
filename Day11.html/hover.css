@@ -1,0 +1,36 @@
+.nav{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: rgba(119, 167, 187, 0.508);
+    align-items: center;
+    border-radius: 20px;
+    
+}
+.svg{
+    width: 50px;
+    height: 50px;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.nav > button{
+    height: 40px;
+    padding: 10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: brown;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+button:hover{
+    padding: 10px;
+    font-size: 25px;
+    background-color: rgb(239, 7, 7);
+    border-radius: 20px;
+}

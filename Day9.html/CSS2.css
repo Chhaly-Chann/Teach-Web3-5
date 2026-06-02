@@ -1,0 +1,12 @@
+.head{
+    color: rgb(227, 13, 13);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    letter-spacing: 5px;
+    border-radius: 15px;
+    padding: 20px;
+}
+.form{
+    width: 90%;
+    height: 80%;
+}
